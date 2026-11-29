@@ -25,7 +25,6 @@
 
 | 원본                   | 링크                                  |
 | ---------------------- | ------------------------------------- |
-| `agy/skills`           | `%USERPROFILE%\.gemini\config\skills` |
 | `claude/settings.json` | `%USERPROFILE%\.claude\settings.json` |
 | `git/.gitconfig`       | `%USERPROFILE%\.gitconfig`            |
 | `git/ignore`           | `%USERPROFILE%\.config\git\ignore`    |

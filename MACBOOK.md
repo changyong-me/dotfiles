@@ -38,7 +38,6 @@
 
 | 원본                     | 링크                                                          |
 | ------------------------ | ------------------------------------------------------------- |
-| `agy/skills`             | `~/.gemini/config/skills`                                     |
 | `claude/settings.json`   | `~/.claude/settings.json`                                     |
 | `git/.gitconfig`         | `~/.gitconfig`                                                |
 | `git/ignore`             | `~/.config/git/ignore`                                        |

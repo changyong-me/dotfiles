@@ -2,8 +2,8 @@
 
 ## 패키지
 
-- brew (casks): `alt-tab`, `helium-browser`, `karabiner-elements`, `orbstack`, `spotify`, `thaw`, `zed`
-- brew (formulae): `ffmpeg`, `gh`, `mas`, `pnpm`, `railway`, `rustup`, `starship`, `uv`, `yt-dlp`
+- brew (casks): `alt-tab`, `craft`, `helium-browser`, `karabiner-elements`, `orbstack`, `sf-symbols`, `spotify`, `thaw`, `zed`
+- brew (formulae): `awscli`, `ffmpeg`, `gh`, `mas`, `pnpm`, `railway`, `rustup`, `starship`, `uv`, `yt-dlp`
 - direct: OpenBot (`https://openbot.run/download/macos/latest`)
 - mas: Final Cut Pro (`424389933`), Logic Pro (`634148309`), Xcode (`497799835`)
 - pnpm: `cf`

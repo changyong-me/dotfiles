@@ -3,7 +3,7 @@
 ## 패키지
 
 - winget (msstore): NVIDIA App (`XP8CLZL93F5Z4P`), Xbox Accessories (`9NBLGGH30XJ3`)
-- winget (winget): `Blizzard.BattleNet`, `Discord.Discord`, `Git.Git`, `GitHub.cli`, `ImputNet.Helium`, `Modrinth.ModrinthApp`, `Spotify.Spotify`, `SynthetifyLabs.OpenBot`, `Valve.Steam`, `ZedIndustries.Zed`
+- winget (winget): `Blizzard.BattleNet`, `Discord.Discord`, `Git.Git`, `GitHub.cli`, `ImputNet.Helium`, `Modrinth.ModrinthApp`, `Spotify.Spotify`, `Valve.Steam`, `ZedIndustries.Zed`
 
 ## 시스템 설정
 
@@ -23,10 +23,10 @@
 
 ## 심볼릭 링크
 
-| 원본                   | 링크                                  |
-| ---------------------- | ------------------------------------- |
-| `claude/settings.json` | `%USERPROFILE%\.claude\settings.json` |
-| `git/.gitconfig`       | `%USERPROFILE%\.gitconfig`            |
-| `git/ignore`           | `%USERPROFILE%\.config\git\ignore`    |
-| `zed/keymap.json`      | `%APPDATA%\Zed\keymap.json`           |
-| `zed/settings.json`    | `%APPDATA%\Zed\settings.json`         |
+| 원본                | 링크                               |
+| ------------------- | ---------------------------------- |
+| `codex/AGENTS.md`   | `%USERPROFILE%\.codex\AGENTS.md`   |
+| `git/.gitconfig`    | `%USERPROFILE%\.gitconfig`         |
+| `git/ignore`        | `%USERPROFILE%\.config\git\ignore` |
+| `zed/keymap.json`   | `%APPDATA%\Zed\keymap.json`        |
+| `zed/settings.json` | `%APPDATA%\Zed\settings.json`      |

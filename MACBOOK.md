@@ -3,10 +3,8 @@
 ## 패키지
 
 - brew (casks): `alt-tab`, `craft`, `helium-browser`, `karabiner-elements`, `orbstack`, `sf-symbols`, `spotify`, `thaw`, `zed`
-- brew (formulae): `awscli`, `ffmpeg`, `gh`, `mas`, `pnpm`, `railway`, `rustup`, `starship`, `uv`, `yt-dlp`
-- direct: OpenBot (`https://openbot.run/download/macos/latest`)
+- brew (formulae): `awscli`, `cloudflare-cli`, `ffmpeg`, `gh`, `mas`, `pnpm`, `railway`, `rustup`, `starship`, `uv`, `yt-dlp`
 - mas: Final Cut Pro (`424389933`), Logic Pro (`634148309`), Xcode (`497799835`)
-- pnpm: `cf`
 
 ## 환경 설정
 
@@ -38,7 +36,7 @@
 
 | 원본                     | 링크                                                          |
 | ------------------------ | ------------------------------------------------------------- |
-| `claude/settings.json`   | `~/.claude/settings.json`                                     |
+| `codex/AGENTS.md`        | `~/.codex/AGENTS.md`                                          |
 | `git/.gitconfig`         | `~/.gitconfig`                                                |
 | `git/ignore`             | `~/.config/git/ignore`                                        |
 | `karabiner/rules.json`   | `~/.config/karabiner/assets/complex_modifications/rules.json` |

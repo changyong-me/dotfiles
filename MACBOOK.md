@@ -2,7 +2,7 @@
 
 ## 패키지
 
-- brew (casks): `alt-tab`, `craft`, `helium-browser`, `karabiner-elements`, `orbstack`, `sf-symbols`, `spotify`, `thaw`, `zed`
+- brew (casks): `alt-tab`, `helium-browser`, `karabiner-elements`, `orbstack`, `sf-symbols`, `spotify`, `thaw`, `zed`
 - brew (formulae): `awscli`, `cloudflare-cli`, `ffmpeg`, `gh`, `mas`, `pnpm`, `railway`, `rustup`, `starship`, `uv`, `yt-dlp`
 - mas: Final Cut Pro (`424389933`), Logic Pro (`634148309`), Xcode (`497799835`)
 

@@ -7,5 +7,9 @@ alias ls='ls -G'
 alias ll='ls -lh'
 alias la='ls -lAh'
 
+yt() {
+  yt-dlp -t "$1" -P "$HOME/Downloads" --no-playlist -- "$(pbpaste)"
+}
+
 eval "$(starship init zsh)"
 preexec() { print; }
